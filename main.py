@@ -92,7 +92,7 @@ class Goyda(QMainWindow):
 			self.label_6.setStyleSheet("color: black")
 		QApplication.processEvents() # <--- субпроцесс почему-то не даёт куте обновлять окно|, пока работает, поэтому надо обновить окно до того, как он зщаработает, и это надо телать так и никак иначе. TIME НЕ ПОМОЖЕТ!
 	def about(self):
-		QMessageBox.about(self,'О программе',"  Nekto's own ffmpeg wrapper\nПрограмма для теста камер, потоков и прочего\n  2026 nekto_n")
+		QMessageBox.about(self,'О программе',"  Nekto's own ffmpeg wrapper\nПрограмма для теста камер, потоков и прочего\n  2026 nekto-n")
 		
 app = QApplication(sys.argv)
 ex = Goyda()
